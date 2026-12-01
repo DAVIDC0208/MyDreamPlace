@@ -46,7 +46,6 @@ section {
   margin-bottom: 40px;
 }
 
-/* ---------- Header ---------- */
 header,
 main,
 .footerContenido {
@@ -84,14 +83,13 @@ nav button {
   margin-left: 8px;
 }
 
-/* ---------- Hero ---------- */
 .hero {
   height: 400px;
   margin-bottom: 0;
   border-radius: 8px;
   background:
     linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
-    url("images/hero.jpg") center / cover;
+    url("images/AustraliaImg1.png") center / cover no-repeat;
   color: white;
   text-align: center;
   display: flex;
@@ -113,7 +111,6 @@ nav button {
   max-width: 360px;
 }
 
-/* ---------- Buscador ---------- */
 .contenedorBusqueda {
   width: 85%;
   margin: -32px auto 40px;
@@ -155,7 +152,6 @@ nav button {
   padding: 10px 36px;
 }
 
-/* ---------- Aviso ---------- */
 .aviso {
   display: flex;
   align-items: center;
@@ -176,7 +172,6 @@ nav button {
   text-decoration: none;
 }
 
-/* ---------- Tarjetas ---------- */
 .subtitulo {
   font-size: 12px;
   max-width: 360px;
@@ -213,7 +208,6 @@ nav button {
   color: #4f4f4f;
 }
 
-/* ---------- Inspiración ---------- */
 .inspiracion {
   flex: 1;
   position: relative;
@@ -259,7 +253,6 @@ nav button {
   line-height: 1.4;
 }
 
-/* ---------- Banner app ---------- */
 .bannerApp {
   display: flex;
   justify-content: space-between;
@@ -267,9 +260,7 @@ nav button {
   height: 155px;
   border-radius: 6px;
   overflow: hidden;
-  background:
-    linear-gradient(90deg, rgba(8, 60, 140, 0.9), rgba(8, 60, 140, 0.2)),
-    url("images/banner-playa.jpg") center / cover;
+  background: url("images/PlayaImg1.png") center / cover no-repeat;
   color: white;
   padding: 0 40px;
   margin-bottom: 60px;
@@ -288,7 +279,6 @@ nav button {
   margin-right: 60px;
 }
 
-/* ---------- Footer ---------- */
 footer {
   margin-top: 40px;
 }
